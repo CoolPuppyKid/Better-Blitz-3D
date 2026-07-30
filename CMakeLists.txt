@@ -19,5 +19,5 @@ file(GLOB_RECURSE BLITZ_SOURCES CONFIGURE_DEPENDS "${CMAKE_CURRENT_SOURCE_DIR}/b
 
 add_executable(blitz ${BLITZ_SOURCES})
 
-target_include_directories(blitz PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/include/")
+target_include_directories(blitz PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/blitz/")
 target_link_libraries(blitz PRIVATE glfw)
