@@ -2,6 +2,8 @@
 
 A modernized version of Blitz3D that is also cross platform.
 
+This is a **PASSION** project don't expect anything too high quality or for the project to be finished.
+
 BTW a entire engine is a big project so most of the important directories and files are listed in DIRECTORY.md
 
 ## The goal.
